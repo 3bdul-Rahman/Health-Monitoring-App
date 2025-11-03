@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665585131667",
+    "project_id": "health-b6b69",
+    "storage_bucket": "health-b6b69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665585131667:android:42251a8a1f51cd3b47ad66",
+        "android_client_info": {
+          "package_name": "com.example.iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3bGjFRsbmj-PXJ191UdGtOPupTXY7y6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
